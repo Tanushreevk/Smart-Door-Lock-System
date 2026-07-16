@@ -1,0 +1,16 @@
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Arduino temporary files
+*.tmp
+*.bak
+
+# VS Code settings (optional)
+.vscode/
+
+# Build folders
+build/
