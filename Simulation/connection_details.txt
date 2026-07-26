@@ -1,0 +1,78 @@
+=========================================================
+SMART DOOR LOCK SYSTEM USING ARDUINO UNO
+Connection Details
+=========================================================
+
+Components Used
+---------------
+1. Arduino UNO
+2. 4x4 Matrix Keypad
+3. SG90 Servo Motor
+
+---------------------------------------------------------
+1. Keypad Connections
+---------------------------------------------------------
+
+Keypad Pin      Arduino UNO Pin
+
+R1              Digital Pin 9
+R2              Digital Pin 8
+R3              Digital Pin 7
+R4              Digital Pin 6
+C1              Digital Pin 5
+C2              Digital Pin 4
+C3              Digital Pin 3
+C4              Digital Pin 2
+
+---------------------------------------------------------
+2. Servo Motor Connections
+---------------------------------------------------------
+
+Servo Wire      Arduino UNO Pin
+
+Brown/Black     GND
+Red             5V
+Orange/Yellow   Digital Pin 10
+
+---------------------------------------------------------
+3. Power Supply
+---------------------------------------------------------
+
+Arduino is powered through the USB cable in the Wokwi
+simulation.
+
+---------------------------------------------------------
+4. Password Configuration
+---------------------------------------------------------
+
+Default Password : 1234
+
+Press '#' to confirm the password.
+Press '*' to clear the entered password.
+
+---------------------------------------------------------
+5. Working
+---------------------------------------------------------
+
+1. User enters the password using the keypad.
+2. Arduino stores the entered digits.
+3. Press '#' to verify the password.
+4. If the password is correct:
+      - Servo rotates to 90 degrees.
+      - Door unlocks.
+      - Waits for 3 seconds.
+      - Servo returns to 0 degrees.
+      - Door locks automatically.
+5. If the password is incorrect:
+      - Door remains locked.
+6. Press '*' at any time to clear the current input.
+
+---------------------------------------------------------
+Author
+---------------------------------------------------------
+
+Project Name:
+Smart Door Lock System using Arduino UNO
+
+Developed By:
+Tanushree V Katti

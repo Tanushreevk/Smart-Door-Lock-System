@@ -1,0 +1,18 @@
+Project Title:
+Smart Door Lock System using Arduino UNO
+
+Description:
+
+The Smart Door Lock System is an embedded security application that provides password-based access control using an Arduino UNO. Users enter a predefined password through a 4×4 matrix keypad. The Arduino verifies the entered password and controls an SG90 servo motor to lock or unlock the door. The project is designed to demonstrate keypad interfacing, servo motor control, embedded programming, and basic security concepts.
+
+Default Password:
+1234
+
+Hardware Used:
+- Arduino UNO
+- 4×4 Matrix Keypad
+- SG90 Servo Motor
+
+Software Used:
+- Arduino IDE
+- Wokwi Simulator

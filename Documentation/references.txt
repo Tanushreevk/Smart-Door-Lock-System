@@ -1,0 +1,16 @@
+References
+
+1. Arduino Official Documentation
+https://docs.arduino.cc/
+
+2. Keypad Library Documentation
+https://playground.arduino.cc/Code/Keypad/
+
+3. Servo Library Documentation
+https://docs.arduino.cc/libraries/servo/
+
+4. Wokwi Arduino Simulator
+https://wokwi.com/
+
+5. Arduino UNO Datasheet
+https://store.arduino.cc/products/arduino-uno-rev3

@@ -1,0 +1,27 @@
+Simulation Notes
+
+Simulation Platform:
+Wokwi
+
+Controller:
+Arduino UNO
+
+Components:
+- 4×4 Matrix Keypad
+- SG90 Servo Motor
+
+Password:
+1234
+
+Confirmation Key:
+#
+
+Clear Key:
+*
+
+Servo Angle:
+0° = Locked
+90° = Unlocked
+
+Unlock Time:
+3 Seconds
